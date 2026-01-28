@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    background-color: darkcyan;
+
+}
+.films__item{
+
+    color: white;
+    min-width: 400px;
+    display: flex;
+    /*flex-direction: column;*/
+    align-items: center;
+    justify-content: center;
+    background-color: #155360;
+    padding: 20px;
+    border-radius: 10px;
+
+
+}
+.films__list{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+}
+.films__item-right{
+    margin-left: 20px;
+    display: inline;
+}
+.image{
+    width: 200px;
+}
+.more__btn{
+    background-color: #0b2429;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+    border: none;
+    margin-top: 20px;
+}.save__btn{
+     background-color: #0b2429;
+     color: white;
+     padding: 10px;
+     border-radius: 5px;
+     cursor: pointer;
+     margin-right: 10px;
+     border: none;
+    margin-top: 20px;
+ }
+.films__name{
+    color: red;
+
+}
